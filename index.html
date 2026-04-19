@@ -1,0 +1,100 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <h2>Dashboard</h2>
+
+    <input type="text" id="searchInput" placeholder="Search table...">
+</header>
+
+<!-- Cards -->
+<section class="cards">
+
+    <div class="card">
+        <h3>Total Users</h3>
+        <p>1,250</p>
+    </div>
+
+    <div class="card">
+        <h3>Orders</h3>
+        <p>530</p>
+    </div>
+
+    <div class="card">
+        <h3>Revenue</h3>
+        <p>$8,450</p>
+    </div>
+
+    <div class="card">
+        <h3>Pending</h3>
+        <p>27</p>
+    </div>
+
+</section>
+
+<!-- Skeleton Loading -->
+<section id="loading">
+
+    <div class="skeleton-row"></div>
+    <div class="skeleton-row"></div>
+    <div class="skeleton-row"></div>
+
+</section>
+
+<!-- Table -->
+<section class="table-section" id="tableSection">
+
+<table id="dataTable">
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>Mohamed</td>
+<td>mohamed@mail.com</td>
+<td>Active</td>
+</tr>
+
+<tr>
+<td>Ahmed</td>
+<td>ahmed@mail.com</td>
+<td>Pending</td>
+</tr>
+
+<tr>
+<td>Kareem</td>
+<td>kareem@mail.com</td>
+<td>Active</td>
+</tr>
+
+<tr>
+<td>Yehia</td>
+<td>yehia@mail.com</td>
+<td>Blocked</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
